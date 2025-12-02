@@ -27,7 +27,7 @@ def create_payment():
         app_user = data.get('app_user', 'test_user')
         amount = int(data.get('amount'))
         description = data.get('description', 'Test payment')
-        embed_data = {"redirecturl": "https://ebookv1.vercel.app/don-hang"}
+        embed_data = {"redirecturl": "https://ducanh-213ebook.vercel.app/gio-hang"}
         item = data.get("item", [{}])
 
         order = {
